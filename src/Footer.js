@@ -1,30 +1,42 @@
 import React from 'react';
-import {
-   
-    FaFacebookSquare,
-    FaGithubSquare,
-    FaInstagram,
-    FaTwitterSquare,
-} from 'react-icons/fa';
+import { FiArrowUp, FiArrowUpRight, FiGithub, FiLinkedin } from 'react-icons/fi';
 
-const Footer = () => {
-    return (
-        <div className='max-w-[1240px] mx-auto py-10 px-14 grid lg:grid-cols-3 gap-8 text-gray-300' name='contacts'>
-            <div>
-                <h1 className='w-full text-4xl font-bold text-[#00df9a]'>CONTACT</h1>
-              
-                <p className='mt-8 lg:text-xl sm:text-[30px]'>Email:- <span>prasadvikash6@gmail.com</span></p>
-                <div className='flex justify-between md:w-[75%] my-6'>
-                    <a href = "https://facebook.com"><FaFacebookSquare size={30} /></a>
-                    <a href = "https://instagram.com"><FaInstagram size={30} /></a>
-                    <a href = "https://github.com/vikashlp"><FaGithubSquare size={30} /></a>
-                    <a href = "https://twitter.com"> <FaTwitterSquare size={30} /></a>
-                </div>
-                <p className='lg:text-xl sm:text-[30px] pt-4'> © Vikash Prasad</p>
-            </div>
+function Footer() {
+  return (
+    <footer className="site-footer page-width">
+      <a className="wordmark" href="#home" aria-label="Back to top">
+        VP<span>.</span>
+      </a>
+      <p>Designed with purpose. Built with care.</p>
+      <div className="footer-end">
+        <div className="footer-links">
+          <a
+            href="https://www.linkedin.com/in/vikash-prasad-706973250"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="LinkedIn profile"
+          >
+            <FiLinkedin />
+          </a>
+          <a
+            href="https://github.com/vikashlp"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub profile"
+          >
+            <FiGithub />
+          </a>
+          <a className="back-to-top" href="#home">
+            Back to top <FiArrowUp aria-hidden="true" />
+          </a>
         </div>
-
-    );
-};
+        <span>© {new Date().getFullYear()} Vikash Prasad</span>
+      </div>
+      <a className="footer-mobile-top" href="#home">
+        Back to top <FiArrowUpRight aria-hidden="true" />
+      </a>
+    </footer>
+  );
+}
 
 export default Footer;
